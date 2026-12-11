@@ -95,6 +95,5 @@ space/                                             the Hugging Face Space (Gradi
 ## Run it yourself
 
 * **Training:** open the notebook in Colab, choose a T4 GPU runtime, and click *Run all*. The dataset ([msambare/fer2013](https://www.kaggle.com/datasets/msambare/fer2013)) downloads automatically with `kagglehub`. The notebook ends by downloading a zip with the trained weights, metrics and figures.
-* **Demo:** copy the files in `space/`, plus `resnet18.pt` from the notebook's output, into a new Gradio Space on Hugging Face.
 
 Built with PyTorch, torchvision, scikit-learn, OpenCV and Gradio.
