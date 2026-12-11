@@ -1,0 +1,10 @@
+# data and training outputs are never committed
+data/
+outputs/
+*.zip
+*.pt
+*.pth
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+DOCUMENTATION.md
